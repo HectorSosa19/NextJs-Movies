@@ -1,8 +1,9 @@
 import {AxiosAdapter} from './http/axios.adapter';
+import {MOVIE_DB_KEY} from '../env';
 
 export const movieDbFetcher = new AxiosAdapter({
   baseUrl: 'https://api.themoviedb.org/3/movie/',
   params: {
-    api_key: '3300c4eb7770a8ecf1b425565010fdb7',
+    api_key: MOVIE_DB_KEY,
   },
 });

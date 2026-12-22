@@ -1,9 +1,13 @@
-##Movies
+# Movies App
 
-##Dev
+React Native app that shows movies from [The Movie Database](https://www.themoviedb.org/) API.
 
-1. Clonar el proyecto
-2. Instalar dependencias `npm install`
-3. Clonar el archivo .env.template a .env y configurar las variables de entorno
-4. Ejecutar el proyecto `npx react-native run-android`
-5. Ios `npm run start:ios` configurar el simulador
+## Run
+
+1. Install dependencies: `npm install`
+2. Copy `src/config/env.example.ts` to `src/config/env.ts` and add your TMDB API key
+3. Start it on Android with `npm run android`, or on iOS with `npm run ios`
+
+## Stack
+
+React Native, TypeScript, React Navigation, Axios
