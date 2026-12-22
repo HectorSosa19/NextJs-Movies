@@ -11,3 +11,9 @@ React Native app that shows movies from [The Movie Database](https://www.themovi
 ## Stack
 
 React Native, TypeScript, React Navigation, Axios
+
+## Test
+
+```bash
+npm test
+```
